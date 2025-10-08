@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santosh Sagar - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Santosh Sagar</a>
+            <button class="mobile-toggle" onclick="toggleMobileMenu()">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link" onclick="closeMobileMenu()">Home</a></li>
+                <li><a href="#about" class="nav-link" onclick="closeMobileMenu()">Summary</a></li>
+                <li><a href="#skills" class="nav-link" onclick="closeMobileMenu()">Tech Skills</a></li>
+                <li><a href="#softskills" class="nav-link" onclick="closeMobileMenu()">Soft Skills</a></li>
+                <li><a href="#projects" class="nav-link" onclick="closeMobileMenu()">Projects</a></li>
+                <li><a href="#contact" class="nav-link" onclick="closeMobileMenu()">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="grid-2">
+                <div class="hero-content">
+                    <h1>BCA Student | Aspiring Developer</h1>
+                    <p class="hero-subtitle">Focusing on Web Development & UI/UX Design</p>
+                    <p class="hero-description">
+                        Enthusiastic entry-level coder with a strong foundation in programming and web technologies. Skilled in writing clean, logical code using C, Python, and JavaScript. Eager to grow and contribute to real-world tech solutions.
+                    </p>
+                    <div class="cta-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <div class="dot dot-red"></div>
+                            <div class="dot dot-yellow"></div>
+                            <div class="dot dot-green"></div>
+                        </div>
+                        <div class="code-content">
+                            <div class="code-line"><span class="keyword">const</span> <span class="function">student</span> = {</div>
+                            <div class="code-line">  name: <span class="string">'Santosh Sagar'</span>,</div>
+                            <div class="code-line">  focus: <span class="string">'Building Creative Projects'</span>,</div>
+                            <div class="code-line">  aiUsage: <span class="string">'Enhanced Efficiency & Debugging'</span>,</div>
+                            <div class="code-line">  <span class="function">solveProblem</span>() {</div>
+                            <div class="code-line">    <span class="keyword">return</span> <span class="string">'Clean Code & Innovation'</span>;</div>
+                            <div class="code-line">  }</div>
+                            <div class="code-line">};</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title fade-in">Professional Summary & Education</h2>
+            <div class="grid-2">
+                <div class="about-image fade-in">🎓</div>
+                <div class="about-content fade-in">
+                    <h3>Entry-Level Coder & Innovator</h3>
+                    <p>Enthusiastic entry-level coder with a strong foundation in programming and web technologies. Skilled in writing clean, logical code using C, Python, and JavaScript. Passionate about building creative projects, solving coding challenges, and continuously learning new tools.</p>
+                    <p>Actively uses AI technologies to enhance coding efficiency, debug smarter, and explore innovative project ideas.</p>
+                    
+                    <h3 style="margin-top: 2rem;">Education</h3>
+                    <p><strong>Bachelor of Computer Applications (BCA) online</strong> <br>Lovely Professional University (LPU Online) | 2025–Present (Currently in 1st Year)</p>
+                    <p><strong>Intermediate (12th)</strong> <br>Government Vocational Junior College for Boys, Hyderabad | 709 Marks</p>
+                </div>
+            </div>
+            <div class="stats grid-3 fade-in">
+                <div class="stat-item" onclick="showStatInfo('languages')">
+                    <div class="stat-number">4+</div>
+                    <div class="stat-label">Programming Languages</div>
+                </div>
+                <div class="stat-item" onclick="showStatInfo('projects')">
+                    <div class="stat-number">6+</div>
+                    <div class="stat-label">Creative Projects Built</div>
+                </div>
+                <div class="stat-item" onclick="showStatInfo('learning')">
+                    <div class="stat-number">AI/ML</div>
+                    <div class="stat-label">Tech Enhancement Focus</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Technical Skills & Proficiency</h2>
+            <div class="skills-grid">
+                <div class="skill-category fade-in">
+                    <h3>💡 Languages & Core</h3>
+                    <div id="language-skills-container"></div>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3>🌐 Web & Frameworks</h3>
+                    <div id="web-skills-container"></div>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3>🛠️ Tools & Cloud</h3>
+                    <div id="tool-skills-container"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="softskills" class="section about">
+        <div class="container">
+            <h2 class="section-title fade-in">Soft Skills & Attributes</h2>
+            <div class="soft-skills-grid fade-in">
+                <div class="soft-skill-item">
+                    <div class="fade-in">🤝</div>
+                    <h4>Teamwork & Collaboration</h4>
+                </div>
+                <div class="soft-skill-item">
+                    <div class="fade-in">🧠</div>
+                    <h4>Problem Solving</h4>
+                </div>
+                <div class="soft-skill-item">
+                    <div class="fade-in">💡</div>
+                    <h4>Creative Thinking</h4>
+                </div>
+                <div class="soft-skill-item">
+                    <div class="fade-in">🔄</div>
+                    <h4>Adaptability</h4>
+                </div>
+                <div class="soft-skill-item">
+                    <div class="fade-in">⏳</div>
+                    <h4>Time Management</h4>
+                </div>
+                <div class="soft-skill-item">
+                    <div class="fade-in">🧑‍🏫</div>
+                    <h4>Leadership & Initiative</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title fade-in">Academic & Personal Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card fade-in" onclick="openProjectModal('portfolio')">
+                    <div class="project-image">🖥️</div>
+                    <div class="project-content">
+                        <h3>Portfolio Website</h3>
+                        <p>Designed and deployed a responsive personal portfolio using HTML, CSS, and JavaScript.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <button class="project-link link-primary" onclick="event.stopPropagation(); openProjectModal('portfolio')">View Details</button>
+                            <a href="#" class="project-link link-secondary" target="_blank" onclick="event.stopPropagation()">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card fade-in" onclick="openProjectModal('todoapp')">
+                    <div class="project-image">✅</div>
+                    <div class="project-content">
+                        <h3>To-Do App</h3>
+                        <p>A task tracker application built using React and Firebase.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">React JS</span>
+                            <span class="project-tag">Firebase</span>
+                        </div>
+                        <div class="project-links">
+                            <button class="project-link link-primary" onclick="event.stopPropagation(); openProjectModal('todoapp')">View Details</button>
+                            <a href="#" class="project-link link-secondary" target="_blank" onclick="event.stopPropagation()">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card fade-in" onclick="openProjectModal('studentdb')">
+                    <div class="project-image">💾</div>
+                    <div class="project-content">
+                        <h3>Student Database System</h3>
+                        <p>A command-line application developed using Python and MySQL.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">MySQL</span>
+                            <span class="project-tag">CLI</span>
+                        </div>
+                        <div class="project-links">
+                            <button class="project-link link-primary" onclick="event.stopPropagation(); openProjectModal('studentdb')">View Details</button>
+                            <a href="#" class="project-link link-secondary" target="_blank" onclick="event.stopPropagation()">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title fade-in">Let's Connect</h2>
+            <div class="grid-2">
+                <div class="contact-info fade-in">
+                    <h3>Get In Touch</h3>
+                    <p>I'm eager for internships and new projects. Reach out to discuss opportunities or collaborations!</p>
+
+                    <div class="contact-item" onclick="window.open('mailto:santoshsagar1518@gmail.com')">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>santoshsagar1518@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item" onclick="window.open('tel:+917780597745')">
+                        <div class="contact-icon">📱</div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 7780597745</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item" onclick="window.open('https://www.linkedin.com/in/santoshsagar1518', '_blank')">
+                        <div class="contact-icon">💼</div>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <p>/in/santoshsagar1518</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form fade-in" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Internship Inquiry" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle" class="modal-title">Project Title</h2>
+                <button class="modal-close" onclick="closeProjectModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="modalDescription" class="modal-description">
+                    Project description will be loaded here...
+                </div>
+                <div id="modalTech" class="modal-tech"></div>
+                <div class="modal-actions">
+                    <a id="liveLink" href="#" class="btn btn-primary" target="_blank">Live Demo</a>
+                    <a id="githubLink" href="#" class="btn btn-secondary" target="_blank">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://github.com/santoshsagar" class="social-link" target="_blank" title="GitHub">🐙</a>
+                <a href="https://linkedin.com/in/santoshsagar1518" class="social-link" target="_blank" title="LinkedIn">💼</a>
+                <a href="mailto:santoshsagar1518@gmail.com" class="social-link" title="Email">📧</a>
+            </div>
+            <p>&copy; 2024 Santosh Sagar. Built with passion and web technologies.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
